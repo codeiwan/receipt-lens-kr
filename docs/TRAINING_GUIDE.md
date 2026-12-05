@@ -1,16 +1,16 @@
-# 🏋️‍♂️ 모델 학습 가이드 (Training Guide)
+# 모델 학습 가이드 (Training Guide)
 
 이 문서는 PaddleOCR을 로컬 GPU(특히 NVIDIA RTX 40 시리즈) 환경에서 학습시키기 위한 **상세 설정 가이드**입니다.
 Python 버전 호환성 및 DLL 누락 문제를 해결한 검증된 절차입니다.
 
-## 🛠️ 1. 사전 요구 사항 (Prerequisites)
+## 1. 사전 요구 사항 (Prerequisites)
 
 * **OS:** Windows 10/11
 * **Python:** 3.8 ~ 3.10 (3.10 권장)
 * **GPU Driver:** 최신 NVIDIA 드라이버 설치
 * **Git:** 설치 필요
 
-## ⚙️ 2. 환경 설정 (Setup Environment)
+## 2. 환경 설정 (Setup Environment)
 
 단순 `pip install`로는 실행되지 않습니다. 아래 순서를 반드시 지켜주세요.
 
@@ -47,7 +47,7 @@ python -c "import paddle; paddle.utils.run_check()"
 
 ---
 
-## 📂 3. 데이터 준비 (Data Preparation)
+## 3. 데이터 준비 (Data Preparation)
 
 PPOCRLabel 등을 이용해 라벨링한 데이터를 학습 포맷으로 변환합니다.
 
@@ -65,7 +65,7 @@ python src/convert_label.py
 
 ---
 
-## 🔥 4. 학습 실행 (Training)
+## 4. 학습 실행 (Training)
 
 모든 설정이 완료되었습니다. 학습 스크립트를 실행합니다.
 이 스크립트는 복잡한 YAML 설정을 파이썬 코드(`train_local.py`) 내에서 자동으로 처리합니다.
